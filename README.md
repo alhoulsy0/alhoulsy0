@@ -39,6 +39,7 @@ Engineering leader and hands-on builder with **14+ years of experience** deliver
 
 | Project | Focus | Stack |
 | :--- | :--- | :--- |
+| **[agent-skills-qa-sec](https://github.com/alhoulsy0/agent-skills-qa-sec)** | Open-source Agent Skills pack (`SKILL.md`) for QA, RAG Evals & OWASP LLM Security + validator CLI | `Agent Skills` `Python` `Security` `CI` |
 | **[sme-ai-risk-demo](https://github.com/alhoulsy0/sme-ai-risk-demo)** | AI-assisted SME risk evaluation web application | `TypeScript` `Next.js` `AI` |
 | **[Cliff-Walking-RL](https://github.com/alhoulsy0/Cliff-Walking-RL)** | Modular Q-Learning & Bellman update RL framework with automated tests & CI | `Python` `RL` `Pytest` `CI` |
 | **[vision-core-morphology-toolkit](https://github.com/alhoulsy0/vision-core-morphology-toolkit)** | Structural computer vision toolkit (Canny, Sobel, morphological ops) | `Python` `OpenCV` `CV` |
