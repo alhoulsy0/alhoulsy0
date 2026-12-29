@@ -64,6 +64,7 @@ flowchart LR
 
 | Project | Focus | Stack | Status |
 | :--- | :--- | :--- | :---: |
+| **[venture-os](https://github.com/alhoulsy0/venture-os)** ([Live Demo](https://alhoulsy0.github.io/venture-os/)) | 8-department, 32-agent Autonomous Startup OS & Spatial Command Center (`Orchestrator/Expert/Senior/Junior`, QA/SecOps Gates, HR, Finance & Cloud Run) | `AI Agents` `React 19` `TypeScript` | [![CI](https://github.com/alhoulsy0/venture-os/actions/workflows/ci.yml/badge.svg)](https://github.com/alhoulsy0/venture-os/actions/workflows/ci.yml) |
 | **[agent-skills-qa-sec](https://github.com/alhoulsy0/agent-skills-qa-sec)** | Cross-agent `SKILL.md` library for QA Automation, RAG Evals, OWASP LLM Security & CI Gates + Python Security Validator CLI (`v0.1.0`) | `Agent Skills` `Python` `Pytest` | [![CI](https://github.com/alhoulsy0/agent-skills-qa-sec/actions/workflows/ci.yml/badge.svg)](https://github.com/alhoulsy0/agent-skills-qa-sec/actions/workflows/ci.yml) |
 | **[Cliff-Walking-RL](https://github.com/alhoulsy0/Cliff-Walking-RL)** | Modular, deterministic Q-Learning reinforcement learning framework (Sutton & Barto) with CLI and convergence test suite | `Python` `NumPy` `Pytest` | [![CI](https://github.com/alhoulsy0/Cliff-Walking-RL/actions/workflows/ci.yml/badge.svg)](https://github.com/alhoulsy0/Cliff-Walking-RL/actions/workflows/ci.yml) |
 | **[sme-ai-risk-demo](https://github.com/alhoulsy0/sme-ai-risk-demo)** | AI-assisted SME risk assessment and compliance evaluation web application | `TypeScript` `Next.js` `AI` | Active |
